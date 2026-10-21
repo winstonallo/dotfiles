@@ -24,6 +24,9 @@ vim.api.nvim_create_autocmd("FileType", {
     end,
 })
 
+vim.keymap.set("ia", "rb", "Reviewed-by: Arthur Bied-Charreton <a.bied-charreton@proxmox.com>")
+vim.keymap.set("ia", "tb", "Tested-by: Arthur Bied-Charreton <a.bied-charreton@proxmox.com>")
+
 require('packer').startup(function(use)
     use 'wbthomason/packer.nvim'
 

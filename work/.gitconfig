@@ -11,6 +11,10 @@
 
 [sendemail]
     suppresscc = all
+    smtpserver = bluemind.proxmox.com
+    smtpuser = a.bied-charreton
+    smtpencryption = tls
+    smtpserverport = 587
 
 [format]
     signoff = true
